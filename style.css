@@ -1,48 +1,48 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-html, body{
+html,
+body {
     width: 100%;
     height: 100%;
 }
 
-.main{
-    position: relative;
-    overflow: hidden;
-}
-.nav{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 7%;
-    width: 100%;
-    z-index: 99;
-    padding:  0px 30px;
-}
-.nav>h3{
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-weight: 400;
-    font-size: 22px;
-}
-.nav>button{
-    padding: 10px 20px;
-    border-radius: 50px;
-    color: white;
-    border: none;
-    background-color: black;
-}
 .main {
     position: relative;
     overflow: hidden;
 }
 
-/* --------Page--------- */
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 7%;
+    width: 100%;
+    position: fixed;
+    z-index: 99;
+    padding: 0px 30px;
+}
+
+.nav>h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.nav>button {
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: #fff;
+    background-color: black;
+    border: none;
+}
+
 .page {
     height: 100vh;
-    width: 100vw;
+    width: 100%;
     position: relative;
     background-color: #f1f1f1;
 }
@@ -54,37 +54,112 @@ html, body{
     height: 25%;
     width: 100%;
     font-size: 100px;
-    white-space: nowrap;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    white-space: nowrap;
 }
 
-.loop h1 {
+.loop>h1 {
     font-weight: 400;
-    /* animation-name: anim;
-    animation-duration: 15s;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite; */
 }
 
-.loop h1 span {
-    /* in the transpernt font for seing that particular  word we add border color  */
-    -webkit-text-stroke: 1.2px black;
-    color: transparent;
+.loop>h1>span {
     font-weight: 500;
+    color: transparent;
+    -webkit-text-stroke: 1.2px black;
 }
-.page h3 {
+
+.loop>h1 {
+    animation-name: anim;
+    animation-timing-function: linear;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes anim {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.page>h3 {
     position: absolute;
-    top: 55%;
-    left: 5%;
+    top: 60%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: 100;
     color: #7c7c7c;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    left: 5%;
 }
 
-.page h4 {
+.page>h4 {
     position: absolute;
-    top: 62%;
+    top: 67%;
     left: 25%;
-    font-weight: 200;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 200;
+}
+
+.page>.right-text {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+}
+.page>.right-text>h3{
+    font-weight: 400;
+    color: #7c7c7c;
+}
+.page>.right-text>h1{
+    line-height: 1.2;
+    font-size: 50px;
+}
+.page>.left-text {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    text-align: end;
+}
+.page>.text-1{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+}
+.page>.text-1>h3{
+    font-weight: 400;
+    color: #7c7c7c;
+}
+.page>.text-1>h1{
+    font-size: 50px;
+    line-height: 1.2;
+}
+.page>.text-2{
+    position: absolute;
+    top: 55%;
+    right: 10%;
+    text-align: end;
+}
+.page>.text-2>p{
+    font-weight: 400;
+    color: #7c7c7c;
+}
+.page>.text-3{
+    position: absolute;
+    top: 40%;
+    right: 10%;
+    text-align: end;
+}
+.page>.text-3>h3{
+    color: #7c7c7c;
+    font-weight: 400;
+}
+.page>.text-3>h1{
+    font-size: 70px;
+}
+canvas{
+    max-height: 100vh;
+    max-width: 100%;
+    position: relative;
+    z-index: 9999;
 }
